@@ -1,0 +1,342 @@
+{
+  "part": 1,
+  "total_parts": 3,
+  "message_count": 67,
+  "messages": [
+    {
+      "conversation": "Saludos y primeros mensajes",
+      "es": "Hola, ¿qué tal?",
+      "en": "Hi, how are you?"
+    },
+    {
+      "conversation": "Saludos y primeros mensajes",
+      "es": "¡Hola! Muy bien, ¿y tú?",
+      "en": "Hi! I'm doing well, how about you?"
+    },
+    {
+      "conversation": "Saludos y primeros mensajes",
+      "es": "Estoy bien, gracias.",
+      "en": "I'm fine, thank you."
+    },
+    {
+      "conversation": "Saludos y primeros mensajes",
+      "es": "Me alegra saberlo.",
+      "en": "I'm glad to hear that."
+    },
+    {
+      "conversation": "Saludos y primeros mensajes",
+      "es": "¿Cómo ha ido tu día?",
+      "en": "How has your day been?"
+    },
+    {
+      "conversation": "Saludos y primeros mensajes",
+      "es": "Bastante bien, ha sido tranquilo.",
+      "en": "Pretty good, it's been quiet."
+    },
+    {
+      "conversation": "Saludos y primeros mensajes",
+      "es": "¿Qué haces ahora?",
+      "en": "What are you doing now?"
+    },
+    {
+      "conversation": "Saludos y primeros mensajes",
+      "es": "Estoy descansando un poco.",
+      "en": "I'm just taking a little break."
+    },
+    {
+      "conversation": "Saludos y primeros mensajes",
+      "es": "Entonces no te molesto más.",
+      "en": "Then I won't bother you any longer."
+    },
+    {
+      "conversation": "Saludos y primeros mensajes",
+      "es": "No molestas, me gusta hablar contigo.",
+      "en": "You're not bothering me; I enjoy talking to you."
+    },
+    {
+      "conversation": "Conocer a alguien",
+      "es": "Creo que todavía no nos conocemos bien.",
+      "en": "I don't think we know each other very well yet."
+    },
+    {
+      "conversation": "Conocer a alguien",
+      "es": "Es verdad, cuéntame algo de ti.",
+      "en": "That's true. Tell me something about yourself."
+    },
+    {
+      "conversation": "Conocer a alguien",
+      "es": "Me gusta escuchar música y salir a caminar.",
+      "en": "I like listening to music and going for walks."
+    },
+    {
+      "conversation": "Conocer a alguien",
+      "es": "¿Qué tipo de música escuchas?",
+      "en": "What kind of music do you listen to?"
+    },
+    {
+      "conversation": "Conocer a alguien",
+      "es": "Un poco de todo, especialmente rock.",
+      "en": "A bit of everything, especially rock."
+    },
+    {
+      "conversation": "Conocer a alguien",
+      "es": "¡Qué bien! A mí también me gusta el rock.",
+      "en": "Nice! I like rock too."
+    },
+    {
+      "conversation": "Conocer a alguien",
+      "es": "¿Tienes algún grupo favorito?",
+      "en": "Do you have a favorite band?"
+    },
+    {
+      "conversation": "Conocer a alguien",
+      "es": "Últimamente escucho música muy variada.",
+      "en": "Lately, I've been listening to all kinds of music."
+    },
+    {
+      "conversation": "Conocer a alguien",
+      "es": "Tenemos algo en común.",
+      "en": "We have something in common."
+    },
+    {
+      "conversation": "Conocer a alguien",
+      "es": "Parece que sí.",
+      "en": "It seems we do."
+    },
+    {
+      "conversation": "Planes para el fin de semana",
+      "es": "¿Tienes planes para este fin de semana?",
+      "en": "Do you have any plans for this weekend?"
+    },
+    {
+      "conversation": "Planes para el fin de semana",
+      "es": "Todavía no he decidido nada.",
+      "en": "I haven't decided anything yet."
+    },
+    {
+      "conversation": "Planes para el fin de semana",
+      "es": "Podríamos hacer algo juntos.",
+      "en": "We could do something together."
+    },
+    {
+      "conversation": "Planes para el fin de semana",
+      "es": "Me parece una buena idea.",
+      "en": "That sounds like a good idea."
+    },
+    {
+      "conversation": "Planes para el fin de semana",
+      "es": "¿Te apetece salir a comer?",
+      "en": "Would you like to go out for lunch?"
+    },
+    {
+      "conversation": "Planes para el fin de semana",
+      "es": "Sí, conozco un sitio agradable.",
+      "en": "Yes, I know a nice place."
+    },
+    {
+      "conversation": "Planes para el fin de semana",
+      "es": "¿Dónde está?",
+      "en": "Where is it?"
+    },
+    {
+      "conversation": "Planes para el fin de semana",
+      "es": "Está cerca del centro.",
+      "en": "It's near the city center."
+    },
+    {
+      "conversation": "Planes para el fin de semana",
+      "es": "Perfecto, podemos ir el sábado.",
+      "en": "Perfect, we can go on Saturday."
+    },
+    {
+      "conversation": "Planes para el fin de semana",
+      "es": "Genial, hablamos para concretar la hora.",
+      "en": "Great, we'll talk to settle on a time."
+    },
+    {
+      "conversation": "Quedar para tomar algo",
+      "es": "¿Te gustaría quedar esta tarde?",
+      "en": "Would you like to meet this afternoon?"
+    },
+    {
+      "conversation": "Quedar para tomar algo",
+      "es": "Sí, tengo tiempo después de las cinco.",
+      "en": "Yes, I'm free after five."
+    },
+    {
+      "conversation": "Quedar para tomar algo",
+      "es": "¿Te viene bien a las seis?",
+      "en": "Does six o'clock work for you?"
+    },
+    {
+      "conversation": "Quedar para tomar algo",
+      "es": "Sí, esa hora me viene perfecta.",
+      "en": "Yes, that time works perfectly for me."
+    },
+    {
+      "conversation": "Quedar para tomar algo",
+      "es": "¿Dónde nos encontramos?",
+      "en": "Where should we meet?"
+    },
+    {
+      "conversation": "Quedar para tomar algo",
+      "es": "Podemos quedar delante de la estación.",
+      "en": "We can meet outside the station."
+    },
+    {
+      "conversation": "Quedar para tomar algo",
+      "es": "De acuerdo, allí estaré.",
+      "en": "All right, I'll be there."
+    },
+    {
+      "conversation": "Quedar para tomar algo",
+      "es": "Te aviso cuando salga de casa.",
+      "en": "I'll let you know when I leave home."
+    },
+    {
+      "conversation": "Quedar para tomar algo",
+      "es": "Perfecto, hasta luego.",
+      "en": "Perfect, see you later."
+    },
+    {
+      "conversation": "Quedar para tomar algo",
+      "es": "¡Hasta luego!",
+      "en": "See you later!"
+    },
+    {
+      "conversation": "Un pequeño retraso",
+      "es": "Voy a llegar unos minutos tarde.",
+      "en": "I'm going to be a few minutes late."
+    },
+    {
+      "conversation": "Un pequeño retraso",
+      "es": "No te preocupes, no tengo prisa.",
+      "en": "Don't worry, I'm not in a hurry."
+    },
+    {
+      "conversation": "Un pequeño retraso",
+      "es": "Hay bastante tráfico.",
+      "en": "There's quite a lot of traffic."
+    },
+    {
+      "conversation": "Un pequeño retraso",
+      "es": "Entiendo, ve con cuidado.",
+      "en": "I understand. Take care."
+    },
+    {
+      "conversation": "Un pequeño retraso",
+      "es": "Creo que llegaré en quince minutos.",
+      "en": "I think I'll be there in fifteen minutes."
+    },
+    {
+      "conversation": "Un pequeño retraso",
+      "es": "Perfecto, esperaré dentro.",
+      "en": "Perfect, I'll wait inside."
+    },
+    {
+      "conversation": "Un pequeño retraso",
+      "es": "Ya estoy cerca.",
+      "en": "I'm nearby now."
+    },
+    {
+      "conversation": "Un pequeño retraso",
+      "es": "Estoy en la entrada.",
+      "en": "I'm at the entrance."
+    },
+    {
+      "conversation": "Un pequeño retraso",
+      "es": "Ahora te veo.",
+      "en": "I can see you now."
+    },
+    {
+      "conversation": "Un pequeño retraso",
+      "es": "¡Hola! Qué alegría verte.",
+      "en": "Hi! It's so nice to see you."
+    },
+    {
+      "conversation": "Hablar del trabajo",
+      "es": "¿Qué tal ha ido el trabajo hoy?",
+      "en": "How was work today?"
+    },
+    {
+      "conversation": "Hablar del trabajo",
+      "es": "Ha sido un día bastante intenso.",
+      "en": "It's been quite an intense day."
+    },
+    {
+      "conversation": "Hablar del trabajo",
+      "es": "¿Has tenido muchas reuniones?",
+      "en": "Have you had many meetings?"
+    },
+    {
+      "conversation": "Hablar del trabajo",
+      "es": "Sí, casi toda la mañana.",
+      "en": "Yes, almost all morning."
+    },
+    {
+      "conversation": "Hablar del trabajo",
+      "es": "Espero que ahora puedas descansar.",
+      "en": "I hope you can relax now."
+    },
+    {
+      "conversation": "Hablar del trabajo",
+      "es": "Eso es justo lo que necesito.",
+      "en": "That's exactly what I need."
+    },
+    {
+      "conversation": "Hablar del trabajo",
+      "es": "¿Mañana también tienes mucho trabajo?",
+      "en": "Do you have a lot of work tomorrow too?"
+    },
+    {
+      "conversation": "Hablar del trabajo",
+      "es": "Por suerte, parece que será más tranquilo.",
+      "en": "Luckily, it looks like it will be quieter."
+    },
+    {
+      "conversation": "Hablar del trabajo",
+      "es": "Entonces podrás organizarte mejor.",
+      "en": "Then you'll be able to organize your time better."
+    },
+    {
+      "conversation": "Hablar del trabajo",
+      "es": "Eso espero, gracias por preguntar.",
+      "en": "I hope so. Thanks for asking."
+    },
+    {
+      "conversation": "Estudios y aprendizaje",
+      "es": "¿Cómo van tus estudios?",
+      "en": "How are your studies going?"
+    },
+    {
+      "conversation": "Estudios y aprendizaje",
+      "es": "Van bien, aunque tengo bastante que aprender.",
+      "en": "They're going well, although I still have a lot to learn."
+    },
+    {
+      "conversation": "Estudios y aprendizaje",
+      "es": "¿Qué estás estudiando ahora?",
+      "en": "What are you studying at the moment?"
+    },
+    {
+      "conversation": "Estudios y aprendizaje",
+      "es": "Estoy aprendiendo desarrollo web.",
+      "en": "I'm learning web development."
+    },
+    {
+      "conversation": "Estudios y aprendizaje",
+      "es": "¿Te está gustando?",
+      "en": "Are you enjoying it?"
+    },
+    {
+      "conversation": "Estudios y aprendizaje",
+      "es": "Sí, especialmente la parte práctica.",
+      "en": "Yes, especially the practical part."
+    },
+    {
+      "conversation": "Estudios y aprendizaje",
+      "es": "¿Hay algo que te resulte difícil?",
+      "en": "Is there anything you find difficult?"
+    }
+  ]
+}

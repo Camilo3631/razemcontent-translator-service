@@ -1,0 +1,342 @@
+{
+  "part": 2,
+  "total_parts": 3,
+  "message_count": 67,
+  "messages": [
+    {
+      "conversation": "Estudios y aprendizaje",
+      "es": "A veces me cuesta entender algunos conceptos.",
+      "en": "Sometimes I find it hard to understand certain concepts."
+    },
+    {
+      "conversation": "Estudios y aprendizaje",
+      "es": "Con práctica seguro que mejorarás.",
+      "en": "I'm sure you'll improve with practice."
+    },
+    {
+      "conversation": "Estudios y aprendizaje",
+      "es": "Eso intento hacer cada día.",
+      "en": "That's what I try to do every day."
+    },
+    {
+      "conversation": "Pedir ayuda",
+      "es": "¿Tienes un momento para ayudarme?",
+      "en": "Do you have a moment to help me?"
+    },
+    {
+      "conversation": "Pedir ayuda",
+      "es": "Claro, dime qué necesitas.",
+      "en": "Of course. Tell me what you need."
+    },
+    {
+      "conversation": "Pedir ayuda",
+      "es": "No consigo resolver un problema.",
+      "en": "I can't seem to solve a problem."
+    },
+    {
+      "conversation": "Pedir ayuda",
+      "es": "¿Qué has intentado hasta ahora?",
+      "en": "What have you tried so far?"
+    },
+    {
+      "conversation": "Pedir ayuda",
+      "es": "He revisado el código varias veces.",
+      "en": "I've checked the code several times."
+    },
+    {
+      "conversation": "Pedir ayuda",
+      "es": "¿Te aparece algún mensaje de error?",
+      "en": "Are you getting any error message?"
+    },
+    {
+      "conversation": "Pedir ayuda",
+      "es": "Sí, pero no entiendo qué significa.",
+      "en": "Yes, but I don't understand what it means."
+    },
+    {
+      "conversation": "Pedir ayuda",
+      "es": "Envíamelo y lo revisamos juntos.",
+      "en": "Send it to me and we'll look at it together."
+    },
+    {
+      "conversation": "Pedir ayuda",
+      "es": "Muchas gracias por tu ayuda.",
+      "en": "Thank you very much for your help."
+    },
+    {
+      "conversation": "Pedir ayuda",
+      "es": "No hay de qué, para eso estamos.",
+      "en": "You're welcome. That's what we're here for."
+    },
+    {
+      "conversation": "Comida y preferencias",
+      "es": "¿Qué te apetece comer hoy?",
+      "en": "What would you like to eat today?"
+    },
+    {
+      "conversation": "Comida y preferencias",
+      "es": "Me apetece algo sencillo.",
+      "en": "I'd like something simple."
+    },
+    {
+      "conversation": "Comida y preferencias",
+      "es": "Podríamos preparar pollo con verduras.",
+      "en": "We could make chicken with vegetables."
+    },
+    {
+      "conversation": "Comida y preferencias",
+      "es": "Me parece perfecto.",
+      "en": "That sounds perfect."
+    },
+    {
+      "conversation": "Comida y preferencias",
+      "es": "¿Quieres que compre algo?",
+      "en": "Would you like me to buy anything?"
+    },
+    {
+      "conversation": "Comida y preferencias",
+      "es": "Solo necesitamos fruta y agua.",
+      "en": "We only need some fruit and water."
+    },
+    {
+      "conversation": "Comida y preferencias",
+      "es": "De acuerdo, pasaré por la tienda.",
+      "en": "All right, I'll stop by the shop."
+    },
+    {
+      "conversation": "Comida y preferencias",
+      "es": "¿A qué hora comemos?",
+      "en": "What time shall we eat?"
+    },
+    {
+      "conversation": "Comida y preferencias",
+      "es": "Sobre las dos, si te parece bien.",
+      "en": "Around two, if that works for you."
+    },
+    {
+      "conversation": "Comida y preferencias",
+      "es": "Perfecto, nos vemos en un rato.",
+      "en": "Perfect, see you in a little while."
+    },
+    {
+      "conversation": "El tiempo",
+      "es": "Hoy hace bastante frío.",
+      "en": "It's quite cold today."
+    },
+    {
+      "conversation": "El tiempo",
+      "es": "Sí, y además está nublado.",
+      "en": "Yes, and it's cloudy too."
+    },
+    {
+      "conversation": "El tiempo",
+      "es": "Parece que va a llover.",
+      "en": "It looks like it's going to rain."
+    },
+    {
+      "conversation": "El tiempo",
+      "es": "Será mejor llevar un paraguas.",
+      "en": "We'd better take an umbrella."
+    },
+    {
+      "conversation": "El tiempo",
+      "es": "¿Tienes uno que pueda usar?",
+      "en": "Do you have one I can use?"
+    },
+    {
+      "conversation": "El tiempo",
+      "es": "Sí, tengo uno de sobra.",
+      "en": "Yes, I have a spare one."
+    },
+    {
+      "conversation": "El tiempo",
+      "es": "Muchas gracias.",
+      "en": "Thank you very much."
+    },
+    {
+      "conversation": "El tiempo",
+      "es": "No hay problema.",
+      "en": "No problem."
+    },
+    {
+      "conversation": "El tiempo",
+      "es": "Ojalá mañana haga mejor tiempo.",
+      "en": "I hope the weather is better tomorrow."
+    },
+    {
+      "conversation": "El tiempo",
+      "es": "Sí, estaría bien que saliera el sol.",
+      "en": "Yes, it would be nice if the sun came out."
+    },
+    {
+      "conversation": "Organizar una llamada",
+      "es": "¿Podemos hablar por teléfono esta noche?",
+      "en": "Can we talk on the phone tonight?"
+    },
+    {
+      "conversation": "Organizar una llamada",
+      "es": "Sí, después de las ocho estoy libre.",
+      "en": "Yes, I'm free after eight."
+    },
+    {
+      "conversation": "Organizar una llamada",
+      "es": "¿Prefieres una llamada o una videollamada?",
+      "en": "Would you prefer a phone call or a video call?"
+    },
+    {
+      "conversation": "Organizar una llamada",
+      "es": "Una llamada está bien.",
+      "en": "A phone call is fine."
+    },
+    {
+      "conversation": "Organizar una llamada",
+      "es": "Perfecto, te llamaré a las ocho y media.",
+      "en": "Perfect, I'll call you at half past eight."
+    },
+    {
+      "conversation": "Organizar una llamada",
+      "es": "Si no contesto, estaré cenando.",
+      "en": "If I don't answer, I'll be having dinner."
+    },
+    {
+      "conversation": "Organizar una llamada",
+      "es": "No pasa nada, espero un poco.",
+      "en": "That's okay, I'll wait a little."
+    },
+    {
+      "conversation": "Organizar una llamada",
+      "es": "Gracias por comprenderlo.",
+      "en": "Thanks for understanding."
+    },
+    {
+      "conversation": "Organizar una llamada",
+      "es": "Hablamos entonces.",
+      "en": "Talk to you then."
+    },
+    {
+      "conversation": "Organizar una llamada",
+      "es": "Hasta esta noche.",
+      "en": "Talk to you tonight."
+    },
+    {
+      "conversation": "Cuando no hay conexión",
+      "es": "No me están llegando tus mensajes.",
+      "en": "Your messages aren't coming through."
+    },
+    {
+      "conversation": "Cuando no hay conexión",
+      "es": "Creo que tengo problemas de conexión.",
+      "en": "I think I'm having connection problems."
+    },
+    {
+      "conversation": "Cuando no hay conexión",
+      "es": "¿Puedes conectarte a otra red?",
+      "en": "Can you connect to another network?"
+    },
+    {
+      "conversation": "Cuando no hay conexión",
+      "es": "Voy a intentarlo ahora.",
+      "en": "I'll try it now."
+    },
+    {
+      "conversation": "Cuando no hay conexión",
+      "es": "Parece que ya funciona.",
+      "en": "It looks like it's working now."
+    },
+    {
+      "conversation": "Cuando no hay conexión",
+      "es": "Sí, acabo de recibir tu mensaje.",
+      "en": "Yes, I just received your message."
+    },
+    {
+      "conversation": "Cuando no hay conexión",
+      "es": "Te escribí hace unos minutos.",
+      "en": "I sent you a message a few minutes ago."
+    },
+    {
+      "conversation": "Cuando no hay conexión",
+      "es": "Ahora me ha llegado todo junto.",
+      "en": "They've all arrived at once now."
+    },
+    {
+      "conversation": "Cuando no hay conexión",
+      "es": "Lo importante es que ya funciona.",
+      "en": "The important thing is that it's working now."
+    },
+    {
+      "conversation": "Cuando no hay conexión",
+      "es": "Exactamente, seguimos hablando.",
+      "en": "Exactly. Let's keep chatting."
+    },
+    {
+      "conversation": "Aclarar un malentendido",
+      "es": "Creo que no me expliqué bien antes.",
+      "en": "I don't think I explained myself well earlier."
+    },
+    {
+      "conversation": "Aclarar un malentendido",
+      "es": "No pasa nada, ¿qué querías decir?",
+      "en": "That's okay. What did you mean?"
+    },
+    {
+      "conversation": "Aclarar un malentendido",
+      "es": "No estaba enfadado contigo.",
+      "en": "I wasn't angry with you."
+    },
+    {
+      "conversation": "Aclarar un malentendido",
+      "es": "Ah, lo había entendido de otra manera.",
+      "en": "Oh, I understood it differently."
+    },
+    {
+      "conversation": "Aclarar un malentendido",
+      "es": "Siento la confusión.",
+      "en": "I'm sorry for the confusion."
+    },
+    {
+      "conversation": "Aclarar un malentendido",
+      "es": "No tienes que disculparte.",
+      "en": "You don't have to apologize."
+    },
+    {
+      "conversation": "Aclarar un malentendido",
+      "es": "Prefiero que hablemos las cosas con calma.",
+      "en": "I'd rather we talk things through calmly."
+    },
+    {
+      "conversation": "Aclarar un malentendido",
+      "es": "Estoy de acuerdo contigo.",
+      "en": "I agree with you."
+    },
+    {
+      "conversation": "Aclarar un malentendido",
+      "es": "Me alegra que lo hayamos aclarado.",
+      "en": "I'm glad we cleared that up."
+    },
+    {
+      "conversation": "Aclarar un malentendido",
+      "es": "A mí también.",
+      "en": "Me too."
+    },
+    {
+      "conversation": "Dar las gracias",
+      "es": "Quería darte las gracias por ayer.",
+      "en": "I wanted to thank you for yesterday."
+    },
+    {
+      "conversation": "Dar las gracias",
+      "es": "No tienes que darme las gracias.",
+      "en": "You don't have to thank me."
+    },
+    {
+      "conversation": "Dar las gracias",
+      "es": "Tu ayuda fue muy importante.",
+      "en": "Your help meant a lot."
+    },
+    {
+      "conversation": "Dar las gracias",
+      "es": "Me alegra haber podido ayudarte.",
+      "en": "I'm glad I could help."
+    }
+  ]
+}

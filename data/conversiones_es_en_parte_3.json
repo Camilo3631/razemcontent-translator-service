@@ -1,0 +1,337 @@
+{
+  "part": 3,
+  "total_parts": 3,
+  "message_count": 66,
+  "messages": [
+    {
+      "conversation": "Dar las gracias",
+      "es": "De verdad, lo aprecio mucho.",
+      "en": "I really appreciate it."
+    },
+    {
+      "conversation": "Dar las gracias",
+      "es": "Cuando necesites algo, dímelo.",
+      "en": "Whenever you need anything, let me know."
+    },
+    {
+      "conversation": "Dar las gracias",
+      "es": "Lo tendré en cuenta.",
+      "en": "I'll keep that in mind."
+    },
+    {
+      "conversation": "Dar las gracias",
+      "es": "Espero poder devolverte el favor.",
+      "en": "I hope I can return the favor."
+    },
+    {
+      "conversation": "Dar las gracias",
+      "es": "No hace falta, lo hice con gusto.",
+      "en": "No need. I was happy to do it."
+    },
+    {
+      "conversation": "Dar las gracias",
+      "es": "Eres muy amable.",
+      "en": "You're very kind."
+    },
+    {
+      "conversation": "Hablar de una película",
+      "es": "¿Has visto alguna película interesante últimamente?",
+      "en": "Have you seen any interesting movies lately?"
+    },
+    {
+      "conversation": "Hablar de una película",
+      "es": "Sí, vi una el fin de semana.",
+      "en": "Yes, I watched one over the weekend."
+    },
+    {
+      "conversation": "Hablar de una película",
+      "es": "¿De qué trataba?",
+      "en": "What was it about?"
+    },
+    {
+      "conversation": "Hablar de una película",
+      "es": "Era una historia de misterio.",
+      "en": "It was a mystery story."
+    },
+    {
+      "conversation": "Hablar de una película",
+      "es": "¿Te gustó el final?",
+      "en": "Did you like the ending?"
+    },
+    {
+      "conversation": "Hablar de una película",
+      "es": "Sí, aunque no me lo esperaba.",
+      "en": "Yes, although I didn't expect it."
+    },
+    {
+      "conversation": "Hablar de una película",
+      "es": "Me gustan las películas que sorprenden.",
+      "en": "I like movies that surprise you."
+    },
+    {
+      "conversation": "Hablar de una película",
+      "es": "A mí también, especialmente los thrillers.",
+      "en": "Me too, especially thrillers."
+    },
+    {
+      "conversation": "Hablar de una película",
+      "es": "Podríamos ver una juntos algún día.",
+      "en": "We could watch one together sometime."
+    },
+    {
+      "conversation": "Hablar de una película",
+      "es": "¡Claro! Me encantaría.",
+      "en": "Of course! I'd love to."
+    },
+    {
+      "conversation": "Música y gustos",
+      "es": "¿Qué canción estás escuchando?",
+      "en": "What song are you listening to?"
+    },
+    {
+      "conversation": "Música y gustos",
+      "es": "Una canción que me recomendaron ayer.",
+      "en": "A song someone recommended to me yesterday."
+    },
+    {
+      "conversation": "Música y gustos",
+      "es": "¿Te está gustando?",
+      "en": "Are you enjoying it?"
+    },
+    {
+      "conversation": "Música y gustos",
+      "es": "Sí, tiene un ritmo muy bueno.",
+      "en": "Yes, it has a really good beat."
+    },
+    {
+      "conversation": "Música y gustos",
+      "es": "¿Me puedes pasar el nombre?",
+      "en": "Can you send me the name?"
+    },
+    {
+      "conversation": "Música y gustos",
+      "es": "Claro, te lo envío ahora.",
+      "en": "Of course, I'll send it to you now."
+    },
+    {
+      "conversation": "Música y gustos",
+      "es": "Ya la encontré.",
+      "en": "I found it."
+    },
+    {
+      "conversation": "Música y gustos",
+      "es": "La voy a escuchar esta tarde.",
+      "en": "I'll listen to it this afternoon."
+    },
+    {
+      "conversation": "Música y gustos",
+      "es": "Luego me dices qué te parece.",
+      "en": "Tell me what you think later."
+    },
+    {
+      "conversation": "Música y gustos",
+      "es": "Seguro que te cuento.",
+      "en": "I'll definitely let you know."
+    },
+    {
+      "conversation": "Buscar una dirección",
+      "es": "¿Sabes cómo llegar a la estación?",
+      "en": "Do you know how to get to the station?"
+    },
+    {
+      "conversation": "Buscar una dirección",
+      "es": "Sí, está a unos diez minutos andando.",
+      "en": "Yes, it's about a ten-minute walk."
+    },
+    {
+      "conversation": "Buscar una dirección",
+      "es": "¿Tengo que seguir todo recto?",
+      "en": "Do I have to go straight ahead?"
+    },
+    {
+      "conversation": "Buscar una dirección",
+      "es": "Sí, y después gira a la derecha.",
+      "en": "Yes, and then turn right."
+    },
+    {
+      "conversation": "Buscar una dirección",
+      "es": "¿Está cerca de la plaza?",
+      "en": "Is it near the square?"
+    },
+    {
+      "conversation": "Buscar una dirección",
+      "es": "Exactamente, está al lado.",
+      "en": "Exactly, it's right next to it."
+    },
+    {
+      "conversation": "Buscar una dirección",
+      "es": "Muchas gracias por indicármelo.",
+      "en": "Thanks a lot for the directions."
+    },
+    {
+      "conversation": "Buscar una dirección",
+      "es": "De nada, que tengas buen día.",
+      "en": "You're welcome. Have a nice day."
+    },
+    {
+      "conversation": "Buscar una dirección",
+      "es": "Creo que ya sé dónde está.",
+      "en": "I think I know where it is now."
+    },
+    {
+      "conversation": "Buscar una dirección",
+      "es": "Perfecto, ¡buen camino!",
+      "en": "Perfect. Have a good trip!"
+    },
+    {
+      "conversation": "Comprar algo",
+      "es": "Quiero comprar unos auriculares nuevos.",
+      "en": "I want to buy some new headphones."
+    },
+    {
+      "conversation": "Comprar algo",
+      "es": "¿Tienes pensado algún modelo?",
+      "en": "Do you have a particular model in mind?"
+    },
+    {
+      "conversation": "Comprar algo",
+      "es": "Estoy comparando varias opciones.",
+      "en": "I'm comparing a few options."
+    },
+    {
+      "conversation": "Comprar algo",
+      "es": "¿Qué es lo más importante para ti?",
+      "en": "What's most important to you?"
+    },
+    {
+      "conversation": "Comprar algo",
+      "es": "Que sean cómodos y tengan buena batería.",
+      "en": "That they're comfortable and have good battery life."
+    },
+    {
+      "conversation": "Comprar algo",
+      "es": "Entonces conviene revisar las opiniones.",
+      "en": "Then it's worth checking the reviews."
+    },
+    {
+      "conversation": "Comprar algo",
+      "es": "Sí, no quiero comprar sin comparar.",
+      "en": "Right, I don't want to buy without comparing."
+    },
+    {
+      "conversation": "Comprar algo",
+      "es": "¿Tienes un presupuesto máximo?",
+      "en": "Do you have a maximum budget?"
+    },
+    {
+      "conversation": "Comprar algo",
+      "es": "Preferiría no gastar demasiado.",
+      "en": "I'd rather not spend too much."
+    },
+    {
+      "conversation": "Comprar algo",
+      "es": "Seguro que encuentras algo adecuado.",
+      "en": "I'm sure you'll find something suitable."
+    },
+    {
+      "conversation": "Cambiar de planes",
+      "es": "Creo que tendremos que cambiar los planes.",
+      "en": "I think we'll have to change our plans."
+    },
+    {
+      "conversation": "Cambiar de planes",
+      "es": "¿Ha ocurrido algo?",
+      "en": "Did something happen?"
+    },
+    {
+      "conversation": "Cambiar de planes",
+      "es": "Me ha surgido un compromiso familiar.",
+      "en": "A family commitment has come up."
+    },
+    {
+      "conversation": "Cambiar de planes",
+      "es": "Entiendo, no te preocupes.",
+      "en": "I understand. Don't worry."
+    },
+    {
+      "conversation": "Cambiar de planes",
+      "es": "¿Podemos dejarlo para otro día?",
+      "en": "Can we leave it for another day?"
+    },
+    {
+      "conversation": "Cambiar de planes",
+      "es": "Por supuesto, cuando te venga bien.",
+      "en": "Of course, whenever works for you."
+    },
+    {
+      "conversation": "Cambiar de planes",
+      "es": "¿Qué tal el domingo?",
+      "en": "How about Sunday?"
+    },
+    {
+      "conversation": "Cambiar de planes",
+      "es": "El domingo me viene bien.",
+      "en": "Sunday works for me."
+    },
+    {
+      "conversation": "Cambiar de planes",
+      "es": "Entonces lo dejamos para ese día.",
+      "en": "Then let's leave it for that day."
+    },
+    {
+      "conversation": "Cambiar de planes",
+      "es": "Perfecto, gracias por comprenderlo.",
+      "en": "Perfect, thanks for understanding."
+    },
+    {
+      "conversation": "Hablar de vacaciones",
+      "es": "¿Tienes pensado viajar este año?",
+      "en": "Are you planning to travel this year?"
+    },
+    {
+      "conversation": "Hablar de vacaciones",
+      "es": "Sí, me gustaría conocer otro país.",
+      "en": "Yes, I'd like to visit another country."
+    },
+    {
+      "conversation": "Hablar de vacaciones",
+      "es": "¿Qué destino tienes en mente?",
+      "en": "Which destination do you have in mind?"
+    },
+    {
+      "conversation": "Hablar de vacaciones",
+      "es": "Estoy pensando en visitar Polonia.",
+      "en": "I'm thinking about visiting Poland."
+    },
+    {
+      "conversation": "Hablar de vacaciones",
+      "es": "¡Qué interesante! ¿Por qué allí?",
+      "en": "How interesting! Why there?"
+    },
+    {
+      "conversation": "Hablar de vacaciones",
+      "es": "Me atraen sus ciudades y su cultura.",
+      "en": "I'm drawn to its cities and culture."
+    },
+    {
+      "conversation": "Hablar de vacaciones",
+      "es": "¿Cuánto tiempo te gustaría quedarte?",
+      "en": "How long would you like to stay?"
+    },
+    {
+      "conversation": "Hablar de vacaciones",
+      "es": "Unos quince días, si puedo organizarlo.",
+      "en": "About fifteen days, if I can arrange it."
+    },
+    {
+      "conversation": "Hablar de vacaciones",
+      "es": "Espero que puedas hacer ese viaje.",
+      "en": "I hope you can take that trip."
+    },
+    {
+      "conversation": "Hablar de vacaciones",
+      "es": "Gracias, a mí también me hace ilusión.",
+      "en": "Thanks, I'm looking forward to it too."
+    }
+  ]
+}

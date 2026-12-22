@@ -3,11 +3,21 @@ from functools import lru_cache
 
 import argostranslate.translate
 from fastapi import FastAPI, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
 MAX_CHARS = int(os.getenv("MAX_CHARS", "5000"))
 
 app = FastAPI(title="razemcontent-translator-service", version="1.0.0")
+
+# CORS: permite que la app llame a este servicio.
+# "*" sirve para probar; antes de publicar, cambia por la direccion real de tu app.
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 
 class TranslateRequest(BaseModel):
